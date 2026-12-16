@@ -25,4 +25,7 @@ ip r a default via "$netmask"1 vrf $vrfname
 # ip vrf exec $vrfname iperf3 -s
 # ip vrf exec $vrfname iperf3 -c
 
+# ip rule add pref 2000 table local
+# ip rule del pref 0
+
 #ip netns del $nsname
